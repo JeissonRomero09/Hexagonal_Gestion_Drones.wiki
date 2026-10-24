@@ -3,6 +3,8 @@
 
 https://github.com/user-attachments/assets/5b23e606-00c8-4654-bd07-c0feb4bcefa7
 
+abrir la ventana Clima: 
+<img width="1270" height="740" alt="image" src="https://github.com/user-attachments/assets/a8785669-d277-4a62-9c05-e88a6268260d" />
 1.Consulta de clima:
 <img width="1272" height="748" alt="image" src="https://github.com/user-attachments/assets/201d4049-3a22-4568-8325-3be6db2c2141" />
 <img width="1245" height="720" alt="image" src="https://github.com/user-attachments/assets/94af8b1d-2453-48c7-8d1b-24954e4b66e0" />
